@@ -1,0 +1,28 @@
+{
+  "whatsapp": "8801307034510",
+  "birds": [
+    {"category": "cockatiel", "bn": "লুটিনো ককাটেল", "en": "Lutino Cockatiel", "pair": "running", "price": 5000, "image": "images/birds/lutino-cockatiel.webp"},
+    {"category": "cockatiel", "bn": "অ্যালবিনো ককাটেল", "en": "Albino Cockatiel", "pair": "running", "price": 6000, "image": "images/birds/albino-cockatiel.webp"},
+    {"category": "cockatiel", "bn": "পাইড ককাটেল", "en": "Pied Cockatiel", "pair": "running", "price": 5500, "image": "images/birds/pied-cockatiel-patched.webp"},
+    {"category": "baby", "bn": "লুটিনো ককাটেল বাচ্চা", "en": "Lutino Cockatiel Baby", "pair": "baby", "price": 1000, "image": "images/birds/lutino-cockatiel-baby.webp"},
+    {"category": "baby", "bn": "অ্যালবিনো ককাটেল বাচ্চা", "en": "Albino Cockatiel Baby", "pair": "baby", "price": 1500, "image": "images/birds/albino-chick-whiteface.webp"},
+    {"category": "baby", "bn": "পাইড ককাটেল বাচ্চা", "en": "Pied Cockatiel Baby", "pair": "baby", "price": 1200, "image": "images/birds/pied-cockatiel-baby.webp"},
+    {"category": "lovebird", "bn": "লুটিনো ফিশার লাভবার্ড", "en": "Lutino Fischer's Lovebird", "pair": "running", "price": 5000, "image": "images/birds/lutino-lovebird.webp"},
+    {"category": "lovebird", "bn": "পারব্লু লাভবার্ড", "en": "Parblue Lovebird", "pair": "running", "price": 8000, "image": "images/birds/parblue-lovebird-creamface.webp"},
+    {"category": "forpus", "bn": "ফরপাস", "en": "Forpus (Parrotlet)", "pair": "running", "price": 6000, "image": "images/birds/forpus.webp"},
+    {"category": "forpus", "bn": "ফরপাস ফ্যালো", "en": "Forpus Fallow", "pair": "pair", "price": 12000, "image": "images/birds/forpus-fallow.webp"},
+    {"category": "budgie", "bn": "বাজরিগার", "en": "Budgerigar (Budgies)", "pair": "running", "price": 700, "image": "images/birds/budgerigar.webp"},
+    {"category": "budgie", "bn": "রেইনবো বাজরিগার", "en": "Rainbow Budgies", "pair": "running", "price": 2000, "image": "images/birds/rainbow-budgie.webp"},
+    {"category": "budgie", "bn": "ইয়েলো ডিএফ জেপি", "en": "Yellow DF JP", "pair": "running", "price": 4000, "image": "images/birds/yellow-jp-budgie.webp"},
+    {"category": "budgie", "bn": "ইংলিশ বাজরিগার", "en": "English Budgie", "pair": "running", "price": 6000, "image": "images/birds/english-budgie.webp"}
+  ],
+  "foods": [
+    {"bn": "এগ ফুড", "en": "Shada Avian Eggfood", "line": "পাখি ও বাচ্চার শক্তি ও বৃদ্ধির জন্য", "image": "images/food/eggfood.webp"},
+    {"bn": "অরগানিক হার্ব", "en": "Shada Avian Organic Herb", "line": "রোগ প্রতিরোধ বাড়ায়, শীতে সুস্থ রাখে", "image": "images/food/organic-herb.webp"},
+    {"bn": "মিক্সড সিড", "en": "Mixed Seed", "line": "প্রতিদিনের পুষ্টিকর দানা", "image": "images/food/mixed-seed.webp"},
+    {"bn": "অমনিভিট", "en": "Omnivit 20g", "line": "মাল্টিভিটামিন সাপ্লিমেন্ট", "image": "images/food/omnivit.webp"},
+    {"bn": "ফার্টিভিট", "en": "Fertivit 20g", "line": "ব্রিডিং ও ডিমের সময়ের জন্য", "image": "images/food/fertivit.webp"},
+    {"bn": "ক্যালসিলাক্স", "en": "Calcilux 20g", "line": "ক্যালসিয়াম সাপ্লিমেন্ট", "image": "images/food/calcilux.webp"},
+    {"bn": "উড শেভিং", "en": "Pets Wood Shaving", "line": "খাঁচার শুকনো, ধুলামুক্ত বিছানা", "image": "images/food/wood-shaving.webp"}
+  ]
+}

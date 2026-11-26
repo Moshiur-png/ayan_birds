@@ -1,0 +1,13 @@
+{
+  "name": "ayan-bird-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ayan Bird House website (Bangla) with WhatsApp ordering",
+  "scripts": {
+    "start": "node local-server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
