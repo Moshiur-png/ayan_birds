@@ -1,0 +1,174 @@
+{
+  "birds": [
+    {
+      "category": "cockatiel",
+      "bn": "লুটিনো ককাটেল",
+      "en": "Lutino Cockatiel",
+      "kind": "রানিং পেয়ার",
+      "price": "৫,০০০",
+      "image": "images/birds/lutino-cockatiel.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Lutino%20Cockatiel%20-%20Running%20Pair%20(Tk%205%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "cockatiel",
+      "bn": "অ্যালবিনো ককাটেল",
+      "en": "Albino Cockatiel",
+      "kind": "রানিং পেয়ার",
+      "price": "৬,০০০",
+      "image": "images/birds/albino-cockatiel.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Albino%20Cockatiel%20-%20Running%20Pair%20(Tk%206%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "cockatiel",
+      "bn": "পাইড ককাটেল",
+      "en": "Pied Cockatiel",
+      "kind": "রানিং পেয়ার",
+      "price": "৫,৫০০",
+      "image": "images/birds/pied-cockatiel-patched.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Pied%20Cockatiel%20-%20Running%20Pair%20(Tk%205%2C500).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "baby",
+      "bn": "লুটিনো ককাটেল বাচ্চা",
+      "en": "Lutino Cockatiel Baby",
+      "kind": "টেম বাচ্চা (জোড়া)",
+      "price": "১,০০০",
+      "image": "images/birds/lutino-cockatiel-baby.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Lutino%20Cockatiel%20Baby%20-%20Tame%20Baby%20Pair%20(Tk%201%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "baby",
+      "bn": "অ্যালবিনো ককাটেল বাচ্চা",
+      "en": "Albino Cockatiel Baby",
+      "kind": "টেম বাচ্চা (জোড়া)",
+      "price": "১,৫০০",
+      "image": "images/birds/albino-chick-whiteface.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Albino%20Cockatiel%20Baby%20-%20Tame%20Baby%20Pair%20(Tk%201%2C500).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "baby",
+      "bn": "পাইড ককাটেল বাচ্চা",
+      "en": "Pied Cockatiel Baby",
+      "kind": "টেম বাচ্চা (জোড়া)",
+      "price": "১,২০০",
+      "image": "images/birds/pied-cockatiel-baby.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Pied%20Cockatiel%20Baby%20-%20Tame%20Baby%20Pair%20(Tk%201%2C200).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "lovebird",
+      "bn": "লুটিনো ফিশার লাভবার্ড",
+      "en": "Lutino Fischer's Lovebird",
+      "kind": "রানিং পেয়ার",
+      "price": "৫,০০০",
+      "image": "images/birds/lutino-lovebird.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Lutino%20Fischer's%20Lovebird%20-%20Running%20Pair%20(Tk%205%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "lovebird",
+      "bn": "পারব্লু লাভবার্ড",
+      "en": "Parblue Lovebird",
+      "kind": "রানিং পেয়ার",
+      "price": "৮,০০০",
+      "image": "images/birds/parblue-lovebird-creamface.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Parblue%20Lovebird%20-%20Running%20Pair%20(Tk%208%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "forpus",
+      "bn": "ফরপাস",
+      "en": "Forpus (Parrotlet)",
+      "kind": "রানিং পেয়ার",
+      "price": "৬,০০০",
+      "image": "images/birds/forpus.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Forpus%20(Parrotlet)%20-%20Running%20Pair%20(Tk%206%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "forpus",
+      "bn": "ফরপাস ফ্যালো",
+      "en": "Forpus Fallow",
+      "kind": "পেয়ার",
+      "price": "১২,০০০",
+      "image": "images/birds/forpus-fallow.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Forpus%20Fallow%20-%20Pair%20(Tk%2012%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "budgie",
+      "bn": "বাজরিগার",
+      "en": "Budgerigar (Budgies)",
+      "kind": "রানিং পেয়ার",
+      "price": "৭০০",
+      "image": "images/birds/budgerigar.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Budgerigar%20(Budgies)%20-%20Running%20Pair%20(Tk%20700).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "budgie",
+      "bn": "রেইনবো বাজরিগার",
+      "en": "Rainbow Budgies",
+      "kind": "রানিং পেয়ার",
+      "price": "২,০০০",
+      "image": "images/birds/rainbow-budgie.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Rainbow%20Budgies%20-%20Running%20Pair%20(Tk%202%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "budgie",
+      "bn": "ইয়েলো ডিএফ জেপি",
+      "en": "Yellow DF JP",
+      "kind": "রানিং পেয়ার",
+      "price": "৪,০০০",
+      "image": "images/birds/yellow-jp-budgie.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Yellow%20DF%20JP%20-%20Running%20Pair%20(Tk%204%2C000).%20Is%20it%20available%3F"
+    },
+    {
+      "category": "budgie",
+      "bn": "ইংলিশ বাজরিগার",
+      "en": "English Budgie",
+      "kind": "রানিং পেয়ার",
+      "price": "৬,০০০",
+      "image": "images/birds/english-budgie.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20English%20Budgie%20-%20Running%20Pair%20(Tk%206%2C000).%20Is%20it%20available%3F"
+    }
+  ],
+  "foods": [
+    {
+      "bn": "এগ ফুড",
+      "line": "পাখি ও বাচ্চার শক্তি ও বৃদ্ধির জন্য",
+      "image": "images/food/eggfood.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Shada%20Avian%20Eggfood.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "অরগানিক হার্ব",
+      "line": "রোগ প্রতিরোধ বাড়ায়, শীতে সুস্থ রাখে",
+      "image": "images/food/organic-herb.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Shada%20Avian%20Organic%20Herb.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "মিক্সড সিড",
+      "line": "প্রতিদিনের পুষ্টিকর দানা",
+      "image": "images/food/mixed-seed.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Mixed%20Seed.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "অমনিভিট",
+      "line": "মাল্টিভিটামিন সাপ্লিমেন্ট",
+      "image": "images/food/omnivit.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Omnivit%2020g.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "ফার্টিভিট",
+      "line": "ব্রিডিং ও ডিমের সময়ের জন্য",
+      "image": "images/food/fertivit.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Fertivit%2020g.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "ক্যালসিলাক্স",
+      "line": "ক্যালসিয়াম সাপ্লিমেন্ট",
+      "image": "images/food/calcilux.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Calcilux%2020g.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    },
+    {
+      "bn": "উড শেভিং",
+      "line": "খাঁচার শুকনো, ধুলামুক্ত বিছানা",
+      "image": "images/food/wood-shaving.webp",
+      "orderUrl": "https://wa.me/8801307034510?text=Hello%20Ayan%20Bird%20House!%20I%20want%20to%20order%3A%20Pets%20Wood%20Shaving.%20Please%20tell%20me%20the%20price%20and%20delivery%20details."
+    }
+  ]
+}
