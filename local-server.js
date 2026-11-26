@@ -32,7 +32,7 @@ const server = http.createServer((req, res) => {
         return send(res, 400, 'Bad request');
     }
 
-    if (pathname === '/api/products') {
+    if (pathname === '/api/products' || pathname === '/api/products.json') {
         return products(req, res);
     }
 

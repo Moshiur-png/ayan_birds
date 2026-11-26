@@ -74,11 +74,12 @@ function foodCard(food) {
 }
 
 
-// Step 4: Load products from the backend
+// Step 4: Load the products
+// (local-server.js builds this file on request; on GitHub Pages it is a real file)
 
 async function loadProducts() {
     try {
-        const response = await fetch('/api/products');
+        const response = await fetch('api/products.json');
         if (!response.ok) throw new Error('HTTP ' + response.status);
 
         const { birds, foods } = await response.json();

@@ -4,6 +4,10 @@
 
 *A Bangla, mobile-first shop website for pet birds and bird food, with one-tap WhatsApp ordering.*
 
+## 🌐 লাইভ সাইট
+
+**https://moshiur-png.github.io/ayan_birds/**
+
 ![ল্যাপটপ ভিউ](docs/laptop.jpg)
 
 <img src="docs/phone.jpg" alt="ফোন ভিউ" width="300">
@@ -21,16 +25,16 @@
 | অংশ | যা দিয়ে তৈরি |
 |---|---|
 | ফ্রন্টএন্ড | HTML, CSS, JavaScript (কোনো ফ্রেমওয়ার্ক নেই) |
-| ব্যাকএন্ড | Node.js, `GET /api/products` |
+| ব্যাকএন্ড | Node.js, `GET /api/products` (লোকালে) |
 | ডেটা | `data/products.json` |
-| হোস্টিং | Vercel-এর উপযোগী (`public/` আর `api/`) |
+| হোস্টিং | GitHub Pages (`gh-pages` ব্রাঞ্চ) |
 
 কোনো বাড়তি প্যাকেজ লাগে না। Node.js 18 বা তার পরের ভার্সন হলেই চলে।
 
 ## নিজের কম্পিউটারে চালানো
 
 ```bash
-git clone https://github.com/moshiuddigno/ayan_birds.git
+git clone https://github.com/Moshiur-png/ayan_birds.git
 cd ayan_birds
 npm start
 ```
@@ -46,10 +50,11 @@ npm test
 ## ফোল্ডার গঠন
 
 ```text
-├── api/products.js       GET /api/products
+├── api/products.js       পণ্যের তালিকা পাঠায়
 ├── data/products.json    পাখি ও খাবারের তালিকা, দাম, WhatsApp নম্বর
 ├── lib/catalog.js        বাংলা সংখ্যায় দাম ও অর্ডার মেসেজ তৈরি
-├── public/               পেজ, CSS, JavaScript, ছবি
+├── public/               পেজ, CSS, JavaScript, ছবি (এটাই লাইভ সাইট)
+├── scripts/build.js      public/api/products.json তৈরি করে
 ├── test/                 স্বয়ংক্রিয় পরীক্ষা
 └── local-server.js       লোকাল সার্ভার
 ```
@@ -62,7 +67,21 @@ npm test
 - **ছবি:** ছবিটা `public/images/birds/`-এ রেখে `"image"`-এ পথ লিখুন, যেমন `"images/birds/my-bird.webp"`।
 - **WhatsApp নম্বর:** `products.json`-এর সাথে `public/index.html`-এর লিংকগুলোও বদলাতে হবে।
 
-বদলের পর কমিট করে পুশ করুন। লোকাল সার্ভার চালু থাকলে বন্ধ করে আবার চালান।
+লোকাল সার্ভার চালু থাকলে বন্ধ করে আবার চালান।
+
+## লাইভ সাইট হালনাগাদ করা
+
+GitHub Pages-এ শুধু স্থির ফাইল চলে, Node.js সার্ভার চলে না। তাই পণ্যের তালিকা আগে `public/api/products.json`-এ তৈরি করে নিতে হয়।
+
+```bash
+npm run build
+git add -A
+git commit -m "Update products"
+git push origin main
+npm run deploy
+```
+
+`npm run deploy` শুধু `public/` ফোল্ডারটা `gh-pages` ব্রাঞ্চে পাঠায়। কয়েক মিনিট পর লাইভ সাইটে বদল দেখা যায়।
 
 ## ছবি সম্পর্কে
 
