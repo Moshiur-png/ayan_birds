@@ -54,7 +54,7 @@ const server = http.createServer((req, res) => {
 
 if (require.main === module) {
     const port = process.env.PORT || 3000;
-    server.listen(port, () => console.log(`Ayan Bird House: http://localhost:${port}`));
+    server.listen(port, () => console.log(`Noyon Bird House: http://localhost:${port}`));
 }
 
 module.exports = server;

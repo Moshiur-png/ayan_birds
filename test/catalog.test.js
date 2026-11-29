@@ -19,7 +19,7 @@ test('shows prices in Bangla digits', () => {
 test('writes the WhatsApp order message for each pair type', () => {
     assert.strictEqual(
         message(bird('Lutino Cockatiel').orderUrl),
-        'Hello Ayan Bird House! I want to order: Lutino Cockatiel - Running Pair (Tk 5,000). Is it available?'
+        'Hello Noyon Bird House! I want to order: Lutino Cockatiel - Running Pair (Tk 5,000). Is it available?'
     );
     assert.match(message(bird('Pied Cockatiel Baby').orderUrl), /Tame Baby Pair \(Tk 1,200\)/);
     assert.match(message(bird('Forpus Fallow').orderUrl), /Forpus Fallow - Pair \(Tk 12,000\)/);
