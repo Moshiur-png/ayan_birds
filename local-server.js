@@ -12,7 +12,10 @@ const TYPES = {
     '.js': 'text/javascript; charset=utf-8',
     '.webp': 'image/webp',
     '.jpg': 'image/jpeg',
-    '.png': 'image/png'
+    '.png': 'image/png',
+    '.ico': 'image/x-icon',
+    '.txt': 'text/plain; charset=utf-8',
+    '.xml': 'application/xml; charset=utf-8'
 };
 
 function send(res, status, text) {

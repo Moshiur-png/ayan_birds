@@ -67,7 +67,7 @@ npm test
 - **ছবি:** ছবিটা `public/images/birds/`-এ রেখে `"image"`-এ পথ লিখুন, যেমন `"images/birds/my-bird.webp"`।
 - **WhatsApp নম্বর:** `products.json`-এর সাথে `public/index.html`-এর লিংকগুলোও বদলাতে হবে।
 
-লোকাল সার্ভার চালু থাকলে বন্ধ করে আবার চালান।
+তারপর `npm run build` চালান, এতে দাম `index.html`-এ বসে যায় (Google এখান থেকেই পড়ে)। `index.html`-এর `build:` চিহ্নের ভেতরের অংশ হাতে বদলাবেন না।
 
 ## লাইভ সাইট হালনাগাদ করা
 

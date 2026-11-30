@@ -16,3 +16,26 @@ test('pages use relative links, so they work under a sub-folder', () => {
         assert.doesNotMatch(read(file), /(href|src)="\/|fetch\('\//, file);
     }
 });
+
+test('public/index.html is up to date (run: npm run build)', () => {
+    const { renderPage } = require('../lib/render');
+    assert.strictEqual(renderPage(read('index.html')), read('index.html'));
+});
+
+test('search engines can read every product without JavaScript', () => {
+    const html = read('index.html');
+    const { birds, foods } = buildCatalog();
+    for (const bird of birds) assert.ok(html.includes(`<h3>${bird.bn}</h3>`) && html.includes('৳' + bird.price), bird.en);
+    for (const food of foods) assert.ok(html.includes(`<h3>${food.bn}</h3>`), food.bn);
+
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+    const shop = schema['@graph'].find((item) => item['@type'] === 'PetStore');
+    assert.strictEqual(shop.hasOfferCatalog.itemListElement.length, birds.length);
+});
+
+test('canonical, robots.txt and sitemap.xml agree on the address', () => {
+    const { SITE } = require('../lib/render');
+    assert.ok(read('index.html').includes(`<link rel="canonical" href="${SITE}">`));
+    assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}sitemap.xml`));
+    assert.ok(read('sitemap.xml').includes(`<loc>${SITE}</loc>`));
+});

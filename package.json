@@ -4,7 +4,7 @@
   "private": true,
   "description": "Noyon Bird House website (Bangla) with WhatsApp ordering",
   "scripts": {
-    "start": "node local-server.js",
+    "start": "npm run build && node local-server.js",
     "build": "node scripts/build.js",
     "deploy": "npm run build && npm test && git subtree push --prefix public origin gh-pages",
     "test": "node --test"
