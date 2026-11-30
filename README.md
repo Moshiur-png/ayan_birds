@@ -6,7 +6,7 @@
 
 ## 🌐 লাইভ সাইট
 
-**https://moshiur-png.github.io/ayan_birds/**
+**https://noyon-birds.vercel.app/**
 
 ![ল্যাপটপ ভিউ](docs/laptop.jpg)
 
